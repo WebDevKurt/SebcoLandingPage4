@@ -1,0 +1,1263 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+    background: linear-gradient(to bottom, #e6f2ff 0%, #ecf5ff 10%, #f2f8ff 20%, #f8fbff 35%, #ffffff 50%, #f8fbff 65%, #f2f8ff 80%, #ecf5ff 90%, #e6f2ff 100%);
+    min-height: 100vh;
+    color: #333;
+    line-height: 1.6;
+    overflow-x: hidden;
+    width: 100%;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+    overflow-x: hidden;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+/* Header */
+.header {
+    padding: 20px;
+    text-align: left;
+}
+
+.logo {
+    width: 280px;
+    height: auto;
+    display: block;
+    image-rendering: -webkit-optimize-contrast;
+    image-rendering: auto;
+    -ms-interpolation-mode: bicubic;
+    object-fit: contain;
+}
+
+/* Main Content */
+.main-content {
+    width: 100%;
+}
+
+.content-wrapper {
+    text-align: center;
+    padding: 40px 20px;
+    max-width: 900px;
+    margin: 0 auto;
+    overflow-x: hidden;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.headline {
+    margin-bottom: 20px;
+    font-family: 'Montserrat', sans-serif;
+    line-height: 1;
+}
+
+.headline-audience {
+    color: #000000;
+    font-weight: bold;
+    font-size: 2.2rem;
+    display: block;
+    margin-bottom: 30px;
+    line-height: 1.1;
+}
+
+.headline-question {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 34px;
+    font-weight: 700;
+    background: linear-gradient(180deg, #4a82ff, #4e7fff, #70a6ff, #1a43f1);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    color: transparent;
+    display: block;
+    margin-bottom: 3px;
+    line-height: 1.1;
+    white-space: nowrap;
+}
+
+.headline-win {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 64px;
+    font-weight: 700;
+    background: linear-gradient(180deg, #4a82ff, #4e7fff, #70a6ff, #1a43f1);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    color: transparent;
+    display: block;
+    margin-bottom: 8px;
+    line-height: 1.1;
+}
+
+.no-more {
+    font-family: 'Inter', sans-serif;
+    font-size: 2.5rem;
+    font-weight: 700;
+    color: #000000;
+    text-align: center;
+    margin-top: 40px;
+    margin-bottom: 15px;
+}
+
+.problems-list {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 40px;
+}
+
+.problem-item {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    background-color: transparent;
+    border: 2px solid #000000;
+    border-radius: 50px;
+    padding: 15px 20px;
+    min-width: 300px;
+    max-width: 450px;
+}
+
+.problem-icon {
+    font-size: 1.8rem;
+    color: #4a82ff;
+}
+
+.problem-text {
+    font-family: 'Poppins', sans-serif;
+    font-size: 1.5rem;
+    font-weight: normal;
+    color: #333;
+    white-space: nowrap;
+}
+
+.description {
+    font-size: 1.25rem;
+    color: #1e6497;
+    font-family: 'Inter', sans-serif;
+    margin-bottom: 30px;
+    line-height: 1.7;
+    max-width: 100%;
+}
+
+.prompt {
+    font-size: 1.25rem;
+    color: #1e6497;
+    font-family: 'Inter', sans-serif;
+    margin-bottom: 30px;
+    margin-top: 0;
+}
+
+.cta-button {
+    background: linear-gradient(135deg, #2563eb 0%, #1d4ed8 100%);
+    color: white;
+    font-size: 2.0rem;
+    font-weight: bold;
+    font-family: 'Inter', sans-serif;
+    padding: 18px 0;
+    width: 240px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    text-align: center;
+    box-shadow: 0 4px 12px rgba(37, 99, 235, 0.3);
+    margin-top: 30px;
+    margin-bottom: 10px;
+}
+
+.cta-button:hover {
+    background: linear-gradient(135deg, #1d4ed8 0%, #1e40af 100%);
+    box-shadow: 0 6px 16px rgba(37, 99, 235, 0.4);
+    transform: translateY(-2px);
+}
+
+.cta-button:active {
+    transform: scale(0.98);
+}
+
+/* Image Section */
+.image-section {
+    width: 100%;
+    margin: 40px 0;
+    padding: 0 20px;
+    max-width: 1000px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.main-image {
+    width: 100%;
+    height: 400px;
+    display: block;
+    object-fit: cover;
+    object-position: center;
+}
+
+/* Trusted By Section */
+.trusted-section {
+    text-align: center;
+    padding: 60px 20px;
+}
+
+.trusted-heading {
+    font-size: 2.75rem;
+    font-weight: bold;
+    background: linear-gradient(180deg, #4a82ff, #4e7fff, #70a6ff, #1a43f1);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    color: transparent;
+    margin-bottom: 40px;
+    line-height: 1.2;
+}
+
+.logos-slider-container {
+    width: 100%;
+    overflow: hidden;
+    position: relative;
+    margin: 0 auto;
+    max-width: 1200px;
+}
+
+.logos-slider {
+    display: flex;
+    align-items: center;
+    gap: 60px;
+    animation: slide 30s linear infinite;
+    width: fit-content;
+}
+
+.logos-slider:hover {
+    animation-play-state: paused;
+}
+
+@keyframes slide {
+    0% {
+        transform: translateX(0);
+    }
+    100% {
+        transform: translateX(-50%);
+    }
+}
+
+.partner-logo {
+    max-width: 250px;
+    max-height: 140px;
+    width: auto;
+    height: auto;
+    object-fit: contain;
+    flex-shrink: 0;
+    filter: grayscale(20%);
+    transition: transform 0.3s ease;
+}
+
+.partner-logo:hover {
+    transform: scale(1.05);
+}
+
+/* How SEBCO Solves Section */
+.solves-section {
+    text-align: center;
+    padding: 60px 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.solves-heading {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 42px;
+    font-weight: 700;
+    background: linear-gradient(180deg, #4a82ff, #4e7fff, #70a6ff, #1a43f1);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    color: transparent;
+    margin-bottom: 15px;
+    line-height: 1.2;
+}
+
+.solves-subtitle {
+    font-family: 'Inter', sans-serif;
+    font-size: 1.5rem;
+    color: #333;
+    margin-bottom: 50px;
+}
+
+.solves-cards {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+    margin-bottom: 40px;
+}
+
+.solves-section .cta-button {
+    margin-top: 40px;
+}
+
+.solve-card {
+    background-color: #ffffff;
+    border: 2px solid #001f77;
+    border-radius: 12px;
+    padding: 40px 30px;
+    max-width: 320px;
+    flex: 1;
+    min-width: 280px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.card-title {
+    font-family: 'Inter', sans-serif;
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: #000000;
+    margin-bottom: 25px;
+    text-align: center;
+    white-space: nowrap;
+}
+
+.card-icon {
+    font-size: 5rem;
+    color: #4a82ff;
+    margin-bottom: 30px;
+    line-height: 1;
+}
+
+.card-icon-image {
+    width: 110px;
+    height: auto;
+    object-fit: contain;
+    display: block;
+    margin: -10px auto 30px auto;
+}
+
+.card-features {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    text-align: left;
+    width: 100%;
+}
+
+.card-features li {
+    font-family: 'Helvetica', 'Arial', sans-serif;
+    font-size: 1.15rem;
+    color: #333;
+    margin-bottom: 8px;
+    padding-left: 20px;
+    position: relative;
+}
+
+.card-features li:before {
+    content: "•";
+    position: absolute;
+    left: 0;
+    color: #333;
+    font-size: 1.2rem;
+}
+
+/* Timeline Section */
+.timeline-section {
+    text-align: center;
+    padding: 60px 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.timeline-heading {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 50px;
+    font-weight: 700;
+    background: linear-gradient(180deg, #4a82ff, #4e7fff, #70a6ff, #1a43f1);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    color: transparent;
+    margin-bottom: 60px;
+    line-height: 1.2;
+}
+
+.timeline-container {
+    position: relative;
+    padding: 40px 0;
+    margin-bottom: 40px;
+}
+
+.timeline-section .cta-button {
+    margin-top: 20px;
+}
+
+/* Success Stories Section */
+.success-stories-section {
+    text-align: center;
+    padding: 60px 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.success-badge {
+    display: inline-block;
+    background: linear-gradient(180deg, #4a82ff, #4e7fff, #70a6ff, #1a43f1);
+    color: white;
+    font-family: 'Inter', sans-serif;
+    font-size: 2rem;
+    font-weight: 600;
+    padding: 10px 50px;
+    border-radius: 40px;
+    margin-bottom: 20px;
+}
+
+.success-heading {
+    font-family: 'Inter', sans-serif;
+    font-size: 3.4rem;
+    font-weight: 700;
+    color: #000000;
+    margin-bottom: 15px;
+    white-space: nowrap;
+}
+
+.mobile-break-only {
+    display: none;
+}
+
+.desktop-break-only {
+    display: inline;
+}
+
+.success-subtitle {
+    font-family: 'Inter', sans-serif;
+    font-size: 1.44rem;
+    color: #333;
+    margin-bottom: 50px;
+    max-width: 800px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.testimonials-container {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.testimonial-card {
+    background: linear-gradient(135deg, #001f77 0%, #0033cc 100%);
+    border-radius: 12px;
+    padding: 30px 25px;
+    max-width: 350px;
+    flex: 1;
+    min-width: 300px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.client-name {
+    font-family: 'Inter', sans-serif;
+    font-size: 1.3rem;
+    font-weight: 700;
+    color: #ffffff;
+    margin-bottom: 5px;
+    text-align: center;
+}
+
+.client-title {
+    font-family: 'Inter', sans-serif;
+    font-size: 1rem;
+    font-style: italic;
+    color: #ffffff;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.testimonial-text {
+    font-family: 'Inter', sans-serif;
+    font-size: 1rem;
+    color: #ffffff;
+    line-height: 1.6;
+    margin-bottom: 20px;
+    flex-grow: 1;
+    text-align: center;
+}
+
+.star-rating {
+    font-size: 1.3rem;
+    color: #FFD700;
+    letter-spacing: 2px;
+    text-align: center;
+}
+
+/* FAQ Section */
+.faq-section {
+    text-align: center;
+    padding: 60px 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.faq-heading {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 3.4rem;
+    font-weight: 700;
+    background: linear-gradient(180deg, #4a82ff, #4e7fff, #70a6ff, #1a43f1);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    color: transparent;
+    margin-bottom: 50px;
+    line-height: 1.2;
+    text-align: center;
+    text-transform: uppercase;
+}
+
+.faq-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.faq-item {
+    background: linear-gradient(135deg, #001f77 0%, #0033cc 100%);
+    border: none;
+    border-radius: 12px;
+    padding: 25px 30px;
+    width: 100%;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.faq-item:hover {
+    box-shadow: 0 4px 12px rgba(0, 31, 119, 0.3);
+    transform: translateY(-2px);
+}
+
+.faq-question-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+}
+
+.faq-question {
+    font-family: 'Inter', sans-serif;
+    font-size: 1.3rem;
+    font-weight: 700;
+    color: #ffffff;
+    margin: 0;
+    text-align: left;
+    flex: 1;
+}
+
+.faq-arrow {
+    font-size: 0.8rem;
+    color: #ffffff;
+    transition: transform 0.3s ease;
+    margin-left: 15px;
+}
+
+.faq-item.active .faq-arrow {
+    transform: rotate(180deg);
+}
+
+.faq-answer-wrapper {
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.4s ease-out;
+    width: 100%;
+}
+
+.faq-item.active .faq-answer-wrapper {
+    max-height: 500px;
+    transition: max-height 0.5s ease-in;
+}
+
+.faq-answer {
+    font-family: 'Inter', sans-serif;
+    font-size: 1rem;
+    color: #ffffff;
+    line-height: 1.6;
+    text-align: left;
+    margin: 0;
+    padding-top: 20px;
+}
+
+/* CTA Section */
+.cta-section {
+    text-align: center;
+    padding: 80px 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.cta-heading {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 3.4rem;
+    font-weight: 700;
+    color: #427bff;
+    margin-bottom: 40px;
+    line-height: 1.2;
+    white-space: pre-line;
+}
+
+.cta-section .cta-button {
+    margin-top: 0;
+}
+
+.timeline-line {
+    position: absolute;
+    top: calc(40px + 17.5px);
+    left: 10%;
+    right: 10%;
+    height: 2px;
+    background-color: #4a82ff;
+    z-index: 1;
+    transform: translateY(-1px);
+}
+
+.timeline-stages {
+    display: flex;
+    justify-content: space-between;
+    align-items: stretch;
+    position: relative;
+    z-index: 2;
+    gap: 20px;
+    padding: 0 5%;
+}
+
+.timeline-stage {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    max-width: 280px;
+}
+
+.stage-node {
+    width: 35px;
+    height: 35px;
+    border-radius: 50%;
+    background: linear-gradient(180deg, #4a82ff, #4e7fff, #70a6ff, #1a43f1);
+    border: 3px solid #ffffff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 25px;
+    position: relative;
+    z-index: 3;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15);
+}
+
+.stage-icon {
+    font-size: 2.5rem;
+    line-height: 1;
+    margin: 15px 0;
+    display: block;
+}
+
+.stage-card {
+    background-color: #ffffff;
+    border-radius: 8px;
+    padding: 30px 25px;
+    width: 100%;
+    height: 380px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+}
+
+.stage-headline {
+    font-family: 'Inter', sans-serif;
+    font-size: 1.95rem;
+    font-weight: 700;
+    color: #000000;
+    margin-bottom: 5px;
+}
+
+.stage-subline {
+    font-family: 'Inter', sans-serif;
+    font-size: 1.1rem;
+    font-weight: 700;
+    color: #000000;
+    margin-bottom: 0;
+}
+
+.card-divider {
+    width: 100%;
+    height: 2px;
+    border-top: 2px dashed #4a82ff;
+    margin: 12px 0;
+}
+
+.stage-description {
+    font-family: 'Inter', sans-serif;
+    font-size: 0.95rem;
+    color: #333;
+    line-height: 1.6;
+    margin: 0;
+    text-align: center;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .logo {
+        width: 240px;
+        max-width: 100%;
+    }
+
+    .headline-audience {
+        font-size: 2.0rem;
+    }
+
+    .headline-question {
+        font-size: 30px;
+        font-weight: 700;
+        white-space: normal;
+    }
+
+    .headline-win {
+        font-size: 54px;
+        font-weight: 700;
+    }
+
+    .no-more {
+        font-size: 2.2rem;
+        margin-top: 30px;
+        margin-bottom: 12px;
+    }
+
+    .problem-item {
+        min-width: 280px;
+        max-width: 350px;
+        padding: 12px 18px;
+    }
+
+    .problem-text {
+        font-size: 1.4rem;
+        white-space: normal;
+    }
+
+    .problem-item {
+        width: 100%;
+        max-width: 100%;
+    }
+
+    .description,
+    .prompt {
+        font-size: 1.15rem;
+    }
+
+    .cta-button {
+        font-size: 1.8rem;
+        width: 220px;
+        padding: 16px 0;
+    }
+
+    .trusted-heading {
+        font-size: 2.5rem;
+    }
+
+    .partner-logo {
+        max-width: 200px;
+        max-height: 120px;
+    }
+
+    .logos-slider {
+        gap: 40px;
+    }
+
+    .content-wrapper {
+        padding: 30px 15px;
+    }
+
+    .main-image {
+        height: 300px;
+    }
+
+    .solves-section {
+        padding: 40px 15px;
+    }
+
+    .solves-heading {
+        font-size: 36px;
+    }
+
+    .solves-subtitle {
+        font-size: 1.3rem;
+        margin-bottom: 40px;
+    }
+
+    .solves-cards {
+        gap: 20px;
+    }
+
+    .solve-card {
+        max-width: 100%;
+        min-width: 100%;
+        padding: 35px 25px;
+    }
+
+    .card-title {
+        font-size: 1.4rem;
+    }
+
+    .card-icon {
+        font-size: 4.5rem;
+    }
+
+    .card-icon-image {
+        width: 95px;
+        margin-top: -8px;
+    }
+
+    .card-features li {
+        font-size: 1.1rem;
+        margin-bottom: 7px;
+    }
+
+    .timeline-section {
+        padding: 40px 15px;
+    }
+
+    .timeline-heading {
+        font-size: 43px;
+        margin-bottom: 40px;
+    }
+
+    .timeline-stages {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 20px;
+        align-items: stretch;
+    }
+
+    .timeline-stage {
+        max-width: 100%;
+        display: flex;
+        flex-direction: column;
+    }
+
+    .timeline-line {
+        display: none;
+    }
+
+    .stage-node {
+        display: none;
+    }
+
+    .stage-card {
+        height: 100%;
+        min-height: 340px;
+        padding: 20px 15px;
+        display: flex;
+        flex-direction: column;
+    }
+
+    .stage-description {
+        font-size: 0.9rem;
+        line-height: 1.5;
+        flex-grow: 1;
+    }
+
+    .success-stories-section {
+        padding: 40px 15px;
+    }
+
+    .success-badge {
+        font-size: 1.7rem;
+        padding: 9px 45px;
+        border-radius: 35px;
+    }
+
+    .success-heading {
+        font-size: 2.2rem;
+        white-space: nowrap;
+    }
+
+    .success-subtitle {
+        font-size: 1.32rem;
+        margin-bottom: 40px;
+    }
+
+    .mobile-break-only {
+        display: inline;
+    }
+
+    .desktop-break-only {
+        display: none;
+    }
+
+    .testimonials-container {
+        gap: 20px;
+    }
+
+    .testimonial-card {
+        max-width: 100%;
+        min-width: 100%;
+        padding: 25px 20px;
+    }
+
+    .faq-section {
+        padding: 40px 15px;
+    }
+
+    .faq-heading {
+        font-size: 2.99rem;
+        margin-bottom: 40px;
+    }
+
+    .faq-container {
+        gap: 15px;
+    }
+
+    .faq-item {
+        padding: 20px 25px;
+    }
+
+    .faq-question {
+        font-size: 1.2rem;
+    }
+
+    .cta-section {
+        padding: 60px 15px;
+    }
+
+    .cta-heading {
+        font-size: 1.6rem;
+        margin-bottom: 30px;
+        white-space: pre-line;
+    }
+}
+
+@media (max-width: 480px) {
+    .container {
+        padding: 10px;
+    }
+
+    .header {
+        padding: 15px 10px;
+    }
+
+    .logo {
+        width: 180px;
+        max-width: 100%;
+    }
+
+    .headline-audience {
+        font-size: 1.7rem;
+    }
+
+    .headline-question {
+        font-size: 26px;
+        font-weight: 700;
+        white-space: normal;
+    }
+
+    .headline-win {
+        font-size: 44px;
+        font-weight: 700;
+    }
+
+    .no-more {
+        font-size: 1.9rem;
+        margin-top: 25px;
+        margin-bottom: 10px;
+    }
+
+    .problem-item {
+        min-width: 260px;
+        max-width: 320px;
+        padding: 10px 15px;
+    }
+
+    .problem-text {
+        font-size: 1.3rem;
+        white-space: normal;
+    }
+
+    .problem-item {
+        width: 100%;
+        max-width: 100%;
+    }
+
+    .description,
+    .prompt {
+        font-size: 0.95rem;
+    }
+
+    .content-wrapper {
+        padding: 20px 10px;
+    }
+
+    .image-section {
+        padding: 0 10px;
+        margin: 30px 0;
+    }
+
+    .main-image {
+        height: 250px;
+    }
+
+    .trusted-section {
+        padding: 40px 10px;
+    }
+
+    .trusted-heading {
+        font-size: 2.3rem;
+        margin-bottom: 30px;
+    }
+
+    .partner-logo {
+        max-width: 180px;
+        max-height: 100px;
+    }
+
+    .logos-slider {
+        gap: 30px;
+    }
+
+    .solves-section {
+        padding: 30px 10px;
+    }
+
+    .solves-heading {
+        font-size: 32px;
+    }
+
+    .solves-subtitle {
+        font-size: 1.2rem;
+        margin-bottom: 30px;
+    }
+
+    .solve-card {
+        padding: 30px 20px;
+    }
+
+    .card-title {
+        font-size: 1.3rem;
+        margin-bottom: 20px;
+    }
+
+    .card-icon {
+        font-size: 4rem;
+        margin-bottom: 25px;
+    }
+
+    .card-icon-image {
+        width: 85px;
+        margin-top: -7px;
+    }
+
+    .card-features li {
+        font-size: 1.05rem;
+        margin-bottom: 6px;
+    }
+
+    .timeline-section {
+        padding: 30px 10px;
+    }
+
+    .timeline-heading {
+        font-size: 38px;
+        margin-bottom: 30px;
+    }
+
+    .timeline-stages {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 20px;
+        align-items: stretch;
+    }
+
+    .timeline-stage {
+        max-width: 100%;
+        display: flex;
+        flex-direction: column;
+    }
+
+    .timeline-line {
+        display: none;
+    }
+
+    .stage-node {
+        display: none;
+    }
+
+    .stage-icon {
+        font-size: 2rem;
+        margin: 12px 0;
+    }
+
+    .stage-card {
+        padding: 20px 15px;
+        height: 100%;
+        min-height: 340px;
+        display: flex;
+        flex-direction: column;
+    }
+
+    .stage-description {
+        font-size: 0.85rem;
+        line-height: 1.5;
+        flex-grow: 1;
+    }
+
+    .stage-headline {
+        font-size: 1.8rem;
+    }
+
+    .stage-subline {
+        font-size: 1rem;
+    }
+
+    .stage-description {
+        font-size: 0.9rem;
+    }
+
+    .success-stories-section {
+        padding: 30px 10px;
+    }
+
+    .success-badge {
+        font-size: 1.5rem;
+        padding: 8px 40px;
+        border-radius: 30px;
+    }
+
+    .success-heading {
+        font-size: 1.9rem;
+        white-space: nowrap;
+    }
+
+    .success-subtitle {
+        font-size: 1.2rem;
+        margin-bottom: 30px;
+    }
+
+    .mobile-break-only {
+        display: inline;
+    }
+
+    .desktop-break-only {
+        display: none;
+    }
+
+    .testimonial-card {
+        padding: 20px 15px;
+    }
+
+    .client-name {
+        font-size: 1.2rem;
+    }
+
+    .testimonial-text {
+        font-size: 0.95rem;
+    }
+
+    .faq-section {
+        padding: 30px 10px;
+    }
+
+    .faq-heading {
+        font-size: 2.58rem;
+        margin-bottom: 30px;
+    }
+
+    .faq-item {
+        padding: 20px 15px;
+    }
+
+    .faq-question {
+        font-size: 1.1rem;
+    }
+
+    .faq-answer {
+        font-size: 0.95rem;
+    }
+
+    .cta-section {
+        padding: 50px 10px;
+    }
+
+    .cta-heading {
+        font-size: 1.4rem;
+        margin-bottom: 25px;
+        white-space: pre-line;
+    }
+}
+
+@media (min-width: 1200px) {
+    .headline-audience {
+        font-size: 2.3rem;
+    }
+
+    .headline-question {
+        font-size: 38px;
+        font-weight: 700;
+    }
+
+    .headline-win {
+        font-size: 72px;
+        font-weight: 700;
+    }
+
+    .description {
+        font-size: 1.3rem;
+    }
+
+    .prompt {
+        font-size: 1.3rem;
+    }
+
+    .trusted-heading {
+        font-size: 3rem;
+    }
+
+    .solves-heading {
+        font-size: 48px;
+    }
+
+    .solves-subtitle {
+        font-size: 1.7rem;
+    }
+
+    .timeline-heading {
+        font-size: 58px;
+    }
+
+    .success-heading {
+        font-size: 3.81rem;
+    }
+
+    .success-subtitle {
+        font-size: 1.56rem;
+    }
+
+    .faq-heading {
+        font-size: 3.81rem;
+    }
+
+    .cta-heading {
+        font-size: 3.81rem;
+    }
+}
+
